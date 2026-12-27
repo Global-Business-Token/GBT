@@ -1,0 +1,15 @@
+{
+  "name": "Global Business Token List",
+  "timestamp": "2026-12-27T00:00:00Z",
+  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "tokens": [
+    {
+      "chainId": 97453,
+      "address": "0x0fe6d114dffe1295af307375da6580ef35a50927",
+      "name": "Global Business Token",
+      "symbol": "GBT",
+      "decimals": 18,
+      "logoURI": "https://raw.githubusercontent.com/Global-Business-Token/GBT/main/IMG-20261227-WA0261.jpg"
+    }
+  ]
+}
